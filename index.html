@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Beach Streams - OceanWatch</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#0ea5e9'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="w-8 h-8 flex items-center justify-center text-primary mr-2">
+                        <i class="ri-water-flash-line text-xl"></i>
+                    </div>
+                    <span class="font-['Pacifico'] text-xl text-primary">OceanWatch</span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Streams</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Cameras</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </nav>
+                <div class="w-6 h-6 flex items-center justify-center md:hidden">
+                    <i class="ri-menu-line text-gray-700"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-primary mb-4">Live Beach Streams</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">Experience Coastal Views in Real-Time from Premium Beach Cameras Around the World</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow">
+                <div class="relative aspect-video bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Beautiful%20sunset%20beach%20with%20golden%20sand%20and%20gentle%20waves%2C%20peaceful%20coastal%20scenery%20with%20warm%20orange%20and%20pink%20sky%20colors%2C%20pristine%20shoreline%20view%2C%20serene%20ocean%20landscape&width=400&height=225&seq=beach1&orientation=landscape')">
+                    <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center">
+                            <i class="ri-play-fill text-2xl text-primary ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-gray-900 mb-1">Sunset Surf Camera</h3>
+                    <p class="text-sm text-gray-600">California Coast</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow">
+                <div class="relative aspect-video bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Tropical%20paradise%20beach%20with%20crystal%20clear%20turquoise%20water%2C%20white%20sand%2C%20palm%20trees%20swaying%20in%20breeze%2C%20bright%20blue%20sky%20with%20fluffy%20white%20clouds%2C%20exotic%20island%20coastline&width=400&height=225&seq=beach2&orientation=landscape')">
+                    <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center">
+                            <i class="ri-play-fill text-2xl text-primary ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-gray-900 mb-1">Tropical Shoreline Camera</h3>
+                    <p class="text-sm text-gray-600">Maldives Resort</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow">
+                <div class="relative aspect-video bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Dramatic%20rocky%20coastline%20with%20powerful%20ocean%20waves%20crashing%20against%20cliffs%2C%20moody%20sky%20with%20storm%20clouds%2C%20rugged%20natural%20seascape%2C%20wild%20coastal%20beauty&width=400&height=225&seq=beach3&orientation=landscape')">
+                    <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center">
+                            <i class="ri-play-fill text-2xl text-primary ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-gray-900 mb-1">Rocky Coast Camera</h3>
+                    <p class="text-sm text-gray-600">Oregon Cliffs</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow">
+                <div class="relative aspect-video bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Peaceful%20harbor%20with%20sailboats%20and%20yachts%20moored%20in%20calm%20blue%20water%2C%20marina%20with%20wooden%20docks%2C%20seagulls%20flying%20overhead%2C%20coastal%20town%20in%20background&width=400&height=225&seq=beach4&orientation=landscape')">
+                    <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center">
+                            <i class="ri-play-fill text-2xl text-primary ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-gray-900 mb-1">Marina Harbor Camera</h3>
+                    <p class="text-sm text-gray-600">Cape Cod Bay</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow">
+                <div class="relative aspect-video bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Vibrant%20beach%20boardwalk%20with%20colorful%20umbrellas%20and%20beach%20chairs%2C%20people%20enjoying%20summer%20activities%2C%20bright%20sunny%20day%20with%20clear%20blue%20sky%2C%20festive%20coastal%20atmosphere&width=400&height=225&seq=beach5&orientation=landscape')">
+                    <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center">
+                            <i class="ri-play-fill text-2xl text-primary ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-gray-900 mb-1">Boardwalk Beach Camera</h3>
+                    <p class="text-sm text-gray-600">Miami Beach</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer hover:shadow-lg transition-shadow">
+                <div class="relative aspect-video bg-cover bg-center" style="background-image: url('https://readdy.ai/api/search-image?query=Serene%20lighthouse%20on%20rocky%20peninsula%20overlooking%20vast%20ocean%2C%20red%20and%20white%20striped%20tower%20against%20dramatic%20sky%2C%20waves%20breaking%20on%20rocks%20below%2C%20maritime%20coastal%20scene&width=400&height=225&seq=beach6&orientation=landscape')">
+                    <div class="absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center">
+                            <i class="ri-play-fill text-2xl text-primary ml-1"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h3 class="font-semibold text-gray-900 mb-1">Lighthouse Point Camera</h3>
+                    <p class="text-sm text-gray-600">Maine Coast</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-sm p-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-device-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Responsive Design</h3>
+                    <p class="text-sm text-gray-600">View On Any Device</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-speed-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Ultra Low Latency</h3>
+                    <p class="text-sm text-gray-600">Real-Time HD Streaming</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-live-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">24/7 Live Streaming</h3>
+                    <p class="text-sm text-gray-600">Continuous Coastal Feeds</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-12 h-12 bg-primary bg-opacity-10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-archive-line text-primary text-xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Archive Access</h3>
+                    <p class="text-sm text-gray-600">Historical Beach Data</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center text-sm text-gray-500">
+                Powered by OceanWatch Technology • Partners & Sponsors Worldwide
+            </div>
+        </div>
+    </footer>
+
+    <script id="stream-interactions">
+        document.addEventListener('DOMContentLoaded', function() {
+            const streamCards = document.querySelectorAll('.group.cursor-pointer');
+            
+            streamCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const title = this.querySelector('h3').textContent;
+                    alert(`Loading ${title}...`);
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'vW8Y6Gu5EFgduJhBC_uNrQ';
+    window.host = 
+</script>
+</body>
+</html>
